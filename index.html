@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AB Construction</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="brand">
+            <img src="imagenes/logo.png" alt="AB Construction Logo" class="logo-img">
+            <div class="logo-text">AB CONSTRUCTION</div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#projects">Services</a></li>
+                <li><a href="#gallery">Project Gallery</a></li>
+                <li><a href="#contact">Free Estimate</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transform your home</h1>
+            <p>Modern, safe, and customized renovations.</p>
+            <a href="#contact" class="btn">Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="projects" class="projects">
+        <h2>We transform your spaces</h2>
+        <div class="gallery">
+            <div class="card">
+                <img src="imagenes/service1.jpg" alt="Remodeling Service 1">
+                <div class="overlay">Remodeling Service 1
+                </div>
+            </div>
+            <div class="card">
+                <img src="imagenes/service2.jpg" alt="Remodeling Service 2">
+                <div class="overlay">Remodeling Service 2</div>
+            </div>
+            <div class="card">
+                <img src="imagenes/service3.jpg" alt="Remodeling Service 3">
+                <div class="overlay">Remodeling Service 3</div>
+            </div>
+            <div class="card">
+                <img src="imagenes/service4.jpg" alt="Remodeling Service 4">
+                <div class="overlay">Remodeling Service 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery -->
+    <section id="gallery" class="projects">
+        <h2>Project Gallery</h2>
+        <div class="gallery">
+            <div class="card">
+                <img src="imagenes/project1.jpg" alt="Project 1">
+                <div class="overlay">Project 1</div>
+            </div>
+            <div class="card">
+                <img src="imagenes/project2.jpg" alt="Project 2">
+                <div class="overlay">Project 2</div>
+            </div>
+            <div class="card">
+                <img src="imagenes/project3.jpg" alt="Project 3">
+                <div class="overlay">Project 3</div>
+            </div>
+            <div class="card">
+                <img src="imagenes/project4.jpg" alt="Project 4">
+                <div class="overlay">Project 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Free Estimate</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="E-mail" required>
+            <input type="tel" name="phone" placeholder="Phone number" required>
+            <textarea name="message" placeholder="Message" required></textarea>
+            <button type="submit">Send Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 AB CONSTRUCTION</p>
+    </footer>
+
+    <!-- Botones sociales flotantes -->
+    <div class="social-buttons">
+        <a href="https://www.instagram.com/ab.constructions.1/" target="_blank" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61580883551544" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/Bconstruct46850" target="_blank" class="social-btn twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.tiktok.com/@ab_constructions_123?is_from_webapp=1&sender_device=pc" target="_blank" class="social-btn tiktok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://wa.me/+19804088334" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- SDK de EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Script personalizado -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
